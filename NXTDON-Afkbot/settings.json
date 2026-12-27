@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "afkbott.aternos.me",
-    "port": 63278,
-    "version": "",
+    "ip": "apexsmp.ddns.net:19145",
+    "port": 19145,
+    "version": "1.21.11",
     "try-creative": false
   },
   "position": {
@@ -20,7 +20,7 @@
   "utils": {
     "auto-auth": {
       "enabled": false,
-      "password": "chalol78"
+      "password": "shoryagod"
     },
     "anti-afk": {
       "enabled": true,
@@ -31,9 +31,6 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Slobos!",
-        "I like to play Minecraft!"
       ]
     },
     "chat-log": true,
